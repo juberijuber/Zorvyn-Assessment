@@ -1,6 +1,9 @@
 # FinanceHub — Finance Data Processing & Access Control
 
+
 A full-stack finance dashboard system with role-based access control, built with **FastAPI + PostgreSQL + React**.
+
+
 
 ---
 
